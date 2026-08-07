@@ -65,17 +65,11 @@ summary:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 13px;
-  background: linear-gradient(145deg, #ff9e5d, #ed6d29);
-  color: #1b0b02;
-  box-shadow: 0 10px 30px rgba(255, 122, 45, 0.24);
-  font-size: 14px;
-  font-weight: 900;
+  display: block;
+  width: 46px;
+  height: 40px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(53, 197, 182, 0.22));
 }
 
 .header-actions {
